@@ -17,5 +17,13 @@
     { "file": "packages/core/src/xlsx/xlsx-read.ts", "reason": "Built-in Excel number format codes of the specification, read from files and never shown." },
     { "file": "packages/core/src/spreadsheet/formula/parser.ts", "reason": "Messages of FormulaSyntaxError for the developer; the cell shows the #ERROR! code and the translated errors.error label." },
     { "file": "packages/core/src/spreadsheet/spreadsheet.ts", "text": "fx", "reason": "Universal function symbol of the formula bar, hidden from assistive technologies; the input is labelled by the formulaBar label." },
-    { "file": "packages/core/src/spreadsheet/spreadsheet.ts", "text": "m/d/yyyy h:mm", "reason": "Excel number format code written in exported files, localized by Excel." }
+    { "file": "packages/core/src/spreadsheet/spreadsheet.ts", "text": "m/d/yyyy h:mm", "reason": "Excel number format code written in exported files, localized by Excel." },
+    { "file": "packages/core/src/codeeditor/codeeditor.ts", "text": "It is a part of a longer code: the context gives what comes before and after it.", "reason": "Instructions sent to the model, never shown." },
+    { "file": "packages/core/src/codeeditor/codeeditor.ts", "text": "Answer with the new code only, in full, in place of the given one: no explanation, no Markdown code fence.", "reason": "Instructions sent to the model, never shown." },
+    { "file": "packages/core/src/codeeditor/codeeditor.ts", "text": "Keep the indentation, and leave what does not have to change as it is.", "reason": "Instructions sent to the model, never shown." },
+    { "file": "packages/core/src/codeeditor/engine/engine.ts", "text": "Fold line", "reason": "Key of a CodeMirror phrase, replaced by a label." },
+    { "file": "packages/core/src/codeeditor/engine/engine.ts", "text": "Unfold line", "reason": "Key of a CodeMirror phrase, replaced by a label." },
+    { "file": "packages/core/src/codeeditor/engine/engine.ts", "text": "Selection deleted", "reason": "Key of a CodeMirror phrase, replaced by a label." },
+    { "file": "packages/core/src/codeeditor/engine/engine.ts", "text": "Control character", "reason": "Key of a CodeMirror phrase, replaced by a label." },
+    { "file": "packages/core/src/codeeditor/engine/theme.ts", "reason": "CSS of the CodeMirror theme: selectors and values, no text." }
 ]
